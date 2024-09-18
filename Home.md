@@ -9,3 +9,9 @@
 # Odte
 
 Oblique Decision Tree Ensemble classifier based on [STree](https://github.com/doctorado-ml/stree) nodes.
+
+# Pages
+
+## [Results with default hyperparameters](https://github.com/Doctorado-ML/Odte/wiki/Results-with-default-hyperparameters)
+## [Results with optimized hyperparameters](https://github.com/Doctorado-ML/Odte/wiki/Results-with-optimized-hyperparameters)
+## [Complexity information (# nodes)](https://github.com/Doctorado-ML/Odte/wiki/Complexity-information-(%23-nodes))
