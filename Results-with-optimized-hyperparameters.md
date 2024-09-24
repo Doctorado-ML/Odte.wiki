@@ -1,4 +1,4 @@
-| # | Dataset|Samples|Features|Classes|ODTE| TBRRoF| TBRaF| TBRoF|
+| # | Dataset|Samples|Features|Classes|ODTE<sup>T</sup>| TBRRoF<sup>T</sup>| TBRaF<sup>T</sup>| TBRoF<sup>T</sup>|
 |-:|:--|--:|--:|--:|:----:|:----:|:----:|:----:|
 | 1 | balance-scale|625|4|3|**0.9774±0.013**| 0.9032±0.024| 0.8972±0.023| 0.8094±0.165|
 | 2 | balloons|16|4|2|**0.7617±0.253**| 0.6300±0.247| 0.5988±0.238| 0.6088±0.246|
