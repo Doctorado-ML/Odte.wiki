@@ -1,4 +1,4 @@
-| Dataset                        | Odte      | TBRRoF    | TBRoF     | TBRaF      | RandomForest | XGBoost  | BaggingJ48SVM-ODT| BagWodt   |
+| Dataset                        | Odte      | TBRRoF    | TBRoF     | TBRaF      | RandomForest | XGBoost  | BaggingJ48SVMODT| BaggingWodt   |
 |--------------------------------|----------:|----------:|----------:|-----------:|-------------:|---------:|-----------:|----------:|
 | balance-scale                  | 4,860408  | 2,879093  | 1,547282  | 2,469628   | 197,43       | 0,035864 | 28,142580  | 3,825708  |
 | balloons                       | 0,719839  | 0,186379  | 0,040097  | 0,102057   | 9,12         | 0,008293 | 0,842440   | 0,178152  |
