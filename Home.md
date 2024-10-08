@@ -15,3 +15,10 @@ Oblique Decision Tree Ensemble classifier based on [STree](https://github.com/do
 ## [Results with default hyperparameters](https://github.com/Doctorado-ML/Odte/wiki/Results-with-default-hyperparameters)
 ## [Results with optimized hyperparameters](https://github.com/Doctorado-ML/Odte/wiki/Results-with-optimized-hyperparameters)
 ## [Complexity information (# nodes)](https://github.com/Doctorado-ML/Odte/wiki/Complexity-information-(%23-nodes))
+
+# Hyperparameters
+
+## [Optimized hyperparameters for ODTE](https://github.com/Doctorado-ML/Odte/wiki/Optimized-hyperparameters-for-ODTE)
+## [Optimized hyperparameters for TBRaF](https://github.com/Doctorado-ML/Odte/wiki/Optimized-hyperparameters-for-TBRaF)
+## [Optimized hyperparameters for TBRoF](https://github.com/Doctorado-ML/Odte/wiki/Optimized-hyperparameters-for-TBRoF)
+## [Optimized hyperparameters for TBRRoF](https://github.com/Doctorado-ML/Odte/wiki/Optimized-hyperparameters-for-TBRRoF)
